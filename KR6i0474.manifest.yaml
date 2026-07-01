@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR6i0474/v1
+canonical_location: https://kanripo.org/bkk/KR6i0474/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說賢者五福德經
+  identifiers:
+    alt_id:
+    - T17n0777
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0777.xml
+    old_id: T17n0777
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0474_000.yaml, hash: 'sha256:da18a9d6f04a01d976a62bfb95d7f4fae39ea80824c11f63ddabf54174e609d4'}
+  - {seq: 1, filename: KR6i0474_001.yaml, hash: 'sha256:8fe603c1c5951f027e8edf4f355dc0dce975629b01c85c07a48331994d5cd1d1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0474_000.markers.yaml, hash: 'sha256:45752346b66b684c5eff9295173197e800d355a3fce597fb9e34b096becc4e10'}
+  - {seq: 1, role: markers, filename: assets/KR6i0474_001.markers.yaml, hash: 'sha256:0a25f9e14706285f6206251760c8833086700c45b8601609a2991182e38644fd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0474_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 383
+  label: 佛說賢者五福德經
+  type: juan
+  level: 1
+hash: sha256:f010fd2a16dda572d6499708a6650e7830758452afa6488db4e288457451c2ac

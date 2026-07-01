@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0474/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說賢者五福德經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0777.xml
+    old_id: T17n0777
+hash: sha256:da18a9d6f04a01d976a62bfb95d7f4fae39ea80824c11f63ddabf54174e609d4
