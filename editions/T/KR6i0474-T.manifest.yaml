@@ -25,7 +25,13 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR6i0474_000-T.markers.yaml, hash: 'sha256:e91fef1fcc3c9bf19e83493da918269159ca96acee04b58e029e1eea37e26dcb'}
   - {seq: 1, role: markers, filename: assets/KR6i0474_001-T.markers.yaml, hash: 'sha256:ad0b475b8ffa19c1c94dfe952e3f91bb52ce55745936a3a87c577670fc70b639'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR6i0474_T_001-juan-start, span: [body, 0, 383]}
+- ref:
+    seq: 1
+    marker_id: KR6i0474_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 383
   label: 佛說賢者五福德經
   type: juan
   level: 1

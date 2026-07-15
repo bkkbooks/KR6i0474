@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0474/v1
 canonical_location: https://kanripo.org/bkk/KR6i0474/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說賢者五福德經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0474_000.yaml, hash: 'sha256:da18a9d6f04a01d976a62bfb95d7f4fae39ea80824c11f63ddabf54174e609d4'}
-  - {seq: 1, filename: KR6i0474_001.yaml, hash: 'sha256:8fe603c1c5951f027e8edf4f355dc0dce975629b01c85c07a48331994d5cd1d1'}
+  - {seq: 1, filename: KR6i0474_001.yaml, hash: 'sha256:0f217bb78ac1aae9f2c48026551d36d857a7ad2ef1e4fd6a78a8b0eb98a039f7'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0474_000.markers.yaml, hash: 'sha256:45752346b66b684c5eff9295173197e800d355a3fce597fb9e34b096becc4e10'}
-  - {seq: 1, role: markers, filename: assets/KR6i0474_001.markers.yaml, hash: 'sha256:0a25f9e14706285f6206251760c8833086700c45b8601609a2991182e38644fd'}
+  - {seq: 1, role: markers, filename: assets/KR6i0474_001.markers.yaml, hash: 'sha256:d8437ae204432248391bbd1142d58e421386febe92515edd796dd7fc6365ec68'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說賢者五福德經
   type: juan
   level: 1
-hash: sha256:f010fd2a16dda572d6499708a6650e7830758452afa6488db4e288457451c2ac
+hash: sha256:33c98310f5ff918d96cd0d7a7b601f237d833ffde8dc86afb3b49084c23a5f2f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
